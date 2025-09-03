@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona z podstronami</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        nav {
+            width: 100%;
+            background: #e74c3c; /* czerwony pasek */
+            display: flex;
+            justify-content: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            display: block;
+        }
+        nav a:hover {
+            background: #c0392b;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            margin-top: 50px; /* wysokość paska */
+        }
+        .section {
+            width: 100%;
+            height: 100vh; /* każdy obrazek na całą stronę */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 2em;
+            color: white;
+            position: relative;
+        }
+        .section img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="container">
+        <div id="home" class="section">
+            <img src="https://picsum.photos/id/1015/1920/1080" alt="HOME">
+            <h2>HOME</h2>
+        </div>
+        <div id="about" class="section">
+            <img src="https://picsum.photos/id/1025/1920/1080" alt="ABOUT">
+            <h2>ABOUT</h2>
+        </div>
+        <div id="services" class="section">
+            <img src="https://picsum.photos/id/1035/1920/1080" alt="SERVICES">
+            <h2>SERVICES</h2>
+        </div>
+        <div id="contact" class="section">
+            <img src="https://picsum.photos/id/1045/1920/1080" alt="CONTACT">
+            <h2>CONTACT</h2>
+        </div>
+    </div>
+</body>
+</html>
