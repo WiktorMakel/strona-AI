@@ -1,0 +1,2 @@
+# strona-AI
+Strona chatgpt
